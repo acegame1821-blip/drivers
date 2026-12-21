@@ -1,0 +1,37 @@
+{
+  "project": "CustomPanVK",
+  "profile_id": "tecno-camon-20-pro-5g-dimensity-8050",
+  "device": {
+    "manufacturer": "TECNO",
+    "model": "TECNO CAMON 20 Pro 5G",
+    "soc": "MediaTek Dimensity 8050",
+    "gpu": "ARM Mali-G77 MC9",
+    "gpu_architecture": "Valhall v9",
+    "gpu_frontend": "Job Manager",
+    "abi_expected": "arm64-v8a",
+    "android_version_observed": null,
+    "root_status_observed": null
+  },
+  "validation": {
+    "status": "not-yet-tested-on-device",
+    "required_checks": [
+      "Confirm exact GPU renderer and product ID from device diagnostics",
+      "Confirm Android API level and arm64 userspace",
+      "Confirm mali_kbase kernel interface and /dev/mali0 access model",
+      "Enumerate Vulkan physical devices using the system loader",
+      "Run a basic offscreen or surface rendering test"
+    ]
+  },
+  "emulator_targets": {
+    "winlator": "not-tested",
+    "mobox": "not-tested",
+    "termux": "diagnostics-only",
+    "termux-box": "not-tested",
+    "gamehub": "not-tested"
+  },
+  "safety": {
+    "requires_root_for_diagnostics": false,
+    "modifies_vendor_partitions": false,
+    "bundles_proprietary_firmware": false
+  }
+}
